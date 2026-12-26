@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="הנתונים שנקראים ונשמרים על ידי כלי מעקב ערכות לימוד במייל והדרכים לכבות ולמחוק את המעקב.">
+  <title>מדיניות פרטיות | Student Parcel Alerts</title>
+  <link rel="stylesheet" href="../parcel-alerts.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">מעבר לתוכן</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a class="site-name" href="../">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        מעקב ערכות לימוד במייל
+      </a>
+      <nav aria-label="ניווט במעקב ערכות לימוד">
+        <a href="../">על הכלי</a>
+        <a href="./" aria-current="page">פרטיות</a>
+        <a href="../terms/">תנאי שימוש</a>
+        <a href="../support/">תמיכה</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="site-width policy-page">
+    <h1>מדיניות פרטיות</h1>
+    <p class="lead"><bdi lang="en" dir="ltr">Student Parcel Alerts</bdi> משתמש במידע להפעלת המעקב ולשליחת עדכונים לחשבון שהפעיל אותו.</p>
+    <section>
+      <h2>גישה ל-Gmail</h2>
+      <p>המסלול האוטומטי מבקש את <code dir="ltr">gmail.readonly</code>, הרשאה שמאפשרת לקרוא את כל תיבת Gmail. בפועל, הכלי מחפש הודעות מהשולח <bdi dir="ltr">do-not-reply@openu.ac.il</bdi> עם הנושא ״ערכת הלימוד שלך בדרכה אל סניף הדואר״. הוא קורא את גוף ההודעה רק אחרי ששניהם מתאימים, ואינו שומר את הגוף. המסלול הידני אינו קורא Gmail.</p>
+    </section>
+    <section>
+      <h2>מה נשמר ולאן הוא נשלח?</h2>
+      <p>בשני המסלולים נתוני המעקב נשמרים ב-Google Apps Script בנפרד לכל חשבון. נשמרים כתובת החשבון, מספרי מעקב, סטטוסים ומועדי בדיקה. המסלול האוטומטי שומר גם פרטי קורס ומזהים של הודעות משלוח תואמות. המסלול הידני משתמש במספרים שהזנתם ומבקש הרשאה לשליחת עדכונים במייל.</p>
+      <p>מספר המעקב נשלח לדואר ישראל. אם צריך להשלים שם קורס, מספר הקורס נשלח לקטלוג האו״פ. Google Apps Script שולח עדכונים לחשבון שהפעיל את המעקב; נתוני המעקב אינם נשלחים אליי כברירת מחדל.</p>
+    </section>
+    <section>
+      <h2>איך הנתונים מוגנים?</h2>
+      <ul>
+        <li><strong>הפרדה בין חשבונות.</strong> המעקב רץ ב-Google Apps Script בשם החשבון שהפעיל אותו. נתוני המעקב נשמרים ב-User Properties, אחסון שמבודד בין משתמשים באפליקציה. המסלול האוטומטי גם בודק שזהות חשבון Gmail תואמת לחשבון שנקשר למעקב.</li>
+        <li><strong>צמצום מידע.</strong> המסלול האוטומטי משתמש בהרשאת קריאה בלבד ב-Gmail. הוא קורא את גוף הודעת המשלוח רק אחרי התאמת השולח והנושא, ומחלץ את המידע הנדרש למעקב. גוף ההודעה אינו נשמר או מועבר לדואר ישראל. הכלי אינו משנה או מוחק הודעות ב-Gmail.</li>
+        <li><strong>חיבורים מוצפנים.</strong> הפניות מדף המעקב ומ-Google Apps Script לשירותים החיצוניים מתבצעות ב-HTTPS. לדואר ישראל נשלח מספר המעקב, ולקטלוג הציבורי של האו״פ נשלח מספר הקורס רק כשצריך להשלים את שמו. עדכוני המעקב נשלחים לכתובת של החשבון שהפעיל אותו.</li>
+        <li><strong>שליטה בגישה ובשמירה.</strong> אפשר לעצור את ההרצות, למחוק את הנתונים השמורים בכלי ולבטל את ההרשאות דרך חשבון Google. הנתונים משמשים להפעלת המעקב והעדכונים.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>שמירה, כיבוי ומחיקה</h2>
+      <p>נתוני מעקב פעיל נשמרים עד 180 יום; נתוני משלוח שנמסר או הוחזר נשמרים עד 30 יום. הניקוי מתבצע בזמן שהמעקב פועל.</p>
+      <p><strong>כיבוי המעקב</strong> עוצר את הבדיקות, אך לא מוחק את הנתונים. בשני המסלולים אפשר לכבות ולמחוק את נתוני המעקב במסך המעקב. מחיקה אינה מוחקת הודעות שכבר נשלחו או גיבויים של Google. לביטול ההרשאה, מסירים את החיבור ב<a href="https://myaccount.google.com/connections">הגדרות החיבורים בחשבון Google</a>.</p>
+    </section>
+    <section>
+      <h2>שאלות פרטיות</h2>
+      <p>השימוש בנתוני Google מוגבל להפעלת המעקב, בהתאם לדרישות <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>. <a href="../support/">אפשר לפנות אליי במייל</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <nav aria-label="מידע נוסף">
+        <a href="../">על הכלי</a>
+        <a href="./" aria-current="page">פרטיות</a>
+        <a href="../terms/">תנאי שימוש</a>
+        <a href="../support/">תמיכה</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
